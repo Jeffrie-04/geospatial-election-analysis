@@ -1,0 +1,32 @@
+# Large data files
+*.csv
+*.txt
+*.xlsx
+*.xls
+
+# Shapefiles (large binary)
+*.shp
+*.dbf
+*.prj
+*.shx
+*.cpg
+*.qpj
+ISE369_Data/
+Adopted_SLDL_2024/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
